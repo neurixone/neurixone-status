@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 192,
     "timeDay": 169,
-    "timeWeek": 129,
+    "timeWeek": 132,
     "timeMonth": 192,
     "timeYear": 192,
     "dailyMinutesDown": {}
@@ -30,7 +30,7 @@
     "uptimeYear": "100.00%",
     "time": 291,
     "timeDay": 301,
-    "timeWeek": 260,
+    "timeWeek": 254,
     "timeMonth": 291,
     "timeYear": 291,
     "dailyMinutesDown": {}
@@ -40,7 +40,7 @@
     "url": "https://auth.neurixone.com/.well-known/openid-configuration",
     "icon": "https://icons.duckduckgo.com/ip3/auth.neurixone.com.ico",
     "slug": "sign-in",
-    "status": "up",
+    "status": "down",
     "uptime": "100.00%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
@@ -48,7 +48,7 @@
     "uptimeYear": "100.00%",
     "time": 2263,
     "timeDay": 131,
-    "timeWeek": 5275,
+    "timeWeek": 5810,
     "timeMonth": 2263,
     "timeYear": 2263,
     "dailyMinutesDown": {}
@@ -66,7 +66,7 @@
     "uptimeYear": "100.00%",
     "time": 534,
     "timeDay": 442,
-    "timeWeek": 483,
+    "timeWeek": 504,
     "timeMonth": 534,
     "timeYear": 534,
     "dailyMinutesDown": {}
