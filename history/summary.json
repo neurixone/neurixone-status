@@ -41,11 +41,11 @@
     "icon": "https://icons.duckduckgo.com/ip3/auth.neurixone.com.ico",
     "slug": "sign-in",
     "status": "down",
-    "uptime": "93.25%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "78.28%",
-    "uptimeMonth": "93.25%",
-    "uptimeYear": "93.25%",
+    "uptime": "93.12%",
+    "uptimeDay": "96.95%",
+    "uptimeWeek": "77.84%",
+    "uptimeMonth": "93.12%",
+    "uptimeYear": "93.12%",
     "time": 1937,
     "timeDay": 269,
     "timeWeek": 211,
@@ -55,7 +55,7 @@
       "2026-12-13": 921,
       "2026-12-15": 485,
       "2026-12-14": 784,
-      "2026-12-16": 0
+      "2026-12-16": 44
     }
   },
   {
