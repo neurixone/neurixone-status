@@ -1,7 +1,7 @@
 url: https://auth.neurixone.com/realms/neurixone/.well-known/openid-configuration
 status: up
 code: 200
-responseTime: 623
-lastUpdated: 2026-12-21T01:55:46.193Z
+responseTime: 443
+lastUpdated: 2026-12-22T03:44:02.179Z
 startTime: 2026-11-23T21:28:58.108Z
 generator: Upptime <https://github.com/upptime/upptime>
