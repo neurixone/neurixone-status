@@ -31,7 +31,7 @@
     "time": 279,
     "timeDay": 160,
     "timeWeek": 200,
-    "timeMonth": 279,
+    "timeMonth": 283,
     "timeYear": 279,
     "dailyMinutesDown": {}
   },
@@ -40,17 +40,17 @@
     "url": "https://auth.neurixone.com/realms/neurixone/.well-known/openid-configuration",
     "icon": "https://icons.duckduckgo.com/ip3/auth.neurixone.com.ico",
     "slug": "sign-in",
-    "status": "down",
-    "uptime": "85.70%",
-    "uptimeDay": "99.99%",
+    "status": "up",
+    "uptime": "85.26%",
+    "uptimeDay": "83.54%",
     "uptimeWeek": "91.34%",
-    "uptimeMonth": "84.97%",
-    "uptimeYear": "85.70%",
-    "time": 1447,
-    "timeDay": 452,
-    "timeWeek": 455,
-    "timeMonth": 1509,
-    "timeYear": 1447,
+    "uptimeMonth": "84.43%",
+    "uptimeYear": "85.26%",
+    "time": 1422,
+    "timeDay": 465,
+    "timeWeek": 458,
+    "timeMonth": 1514,
+    "timeYear": 1422,
     "dailyMinutesDown": {
       "2026-12-13": 921,
       "2026-12-15": 485,
@@ -59,7 +59,8 @@
       "2026-12-18": 1440,
       "2026-12-17": 1440,
       "2026-12-16": 827,
-      "2026-12-25": 0
+      "2026-12-26": 52,
+      "2026-12-25": 185
     }
   },
   {
@@ -76,7 +77,7 @@
     "time": 637,
     "timeDay": 435,
     "timeWeek": 452,
-    "timeMonth": 653,
+    "timeMonth": 655,
     "timeYear": 637,
     "dailyMinutesDown": {}
   }
