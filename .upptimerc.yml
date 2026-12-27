@@ -15,6 +15,18 @@ sites:
   - name: Neurix Live
     url: https://live.neurixone.com/health
     __dangerous__body_down_if_text_missing: ok
+  # Neurix Cast (Service status inside Cast, Cast S234). Cast lists a service by the name's id here: cast-app,
+  # screen-players, remote and neurix-store, so these names must not change. The Cast app itself is still behind the
+  # staff login, so its check asks the same service at an address that is open to screens.
+  - name: Cast app
+    url: https://cast.neurixone.com/cast/player/venue
+    __dangerous__body_down_if_text_missing: '"version"'
+  - name: Screen players
+    url: https://cast.neurixone.com/cast/player/
+  - name: Remote
+    url: https://cast.neurixone.com/remote/
+  - name: Neurix Store
+    url: https://store.neurixone.com
 
 status-website:
   cname: status.neurixone.com
@@ -23,7 +35,7 @@ status-website:
   name: NeurixOne status
   theme: dark
   introTitle: "Is NeurixOne working?"
-  introMessage: Live status of the NeurixOne website, your account and sign-in, and Neurix Live, checked every five minutes from outside our own servers. When something goes wrong, we post what happened and when it is fixed.
+  introMessage: Live status of the NeurixOne website, your account and sign-in, Neurix Live, Neurix Cast and Neurix Store, checked every five minutes from outside our own servers. When something goes wrong, we post what happened and when it is fixed.
   navbar:
     - title: Status
       href: /
